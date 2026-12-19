@@ -1,0 +1,9 @@
+city;project;unit;price;area_m2;source
+Demo Coast;Example Residence;101;R$ 800.000,00;80,00;synthetic-a
+Demo Coast;Example Residence;102;R$ 900.000,00;90,00;synthetic-a
+ demo coast ;example residence;101;800000;80;synthetic-b
+Demo Coast;Example Tower;201;R$ 1.200.000,00;100,00;synthetic-a
+Demo Coast;Example Tower;201;R$ 1.250.000,00;100,00;synthetic-b
+Demo Hills;Sample Gardens;301;R$ 1.050.000,00;105,00;synthetic-a
+Demo Hills;Sample Gardens;302;not available;104,00;synthetic-a
+Demo Hills;Sample Gardens;303;R$ 950.000,00;0;synthetic-a
